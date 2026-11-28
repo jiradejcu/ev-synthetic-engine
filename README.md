@@ -61,6 +61,32 @@ app/      Android app
 
 ## Build & run
 
+### Public app download and audio previews
+
+The download site is at **https://ev-engine.vatanutanon.me**. It serves the verified
+Android debug APK and three 26-second WAV demos from the successful `main` build
+at commit `62c5ad7`. Live simulation and Android Auto run in the installed Android
+app; the website provides recorded previews. `/run` redirects to those previews.
+
+The site source and standard-library Python server are in `web/`. To prepare it
+from the extracted GitHub Actions artifact, then serve it locally:
+
+```bash
+python3 web/prepare.py /absolute/path/to/extracted/ev-synthetic-engine
+python3 web/serve.py --port 8900
+```
+
+Preparation checks the APK's SHA-256 against the verified build before copying it.
+For a future APK release, update that expected hash, version, and build provenance
+after verifying the new artifact. Generated files in `web/dist/` are ignored by Git.
+
+On the deployment server, the systemd user services `ev-synthetic-engine-web` and
+`ev-synthetic-engine-tunnel` start automatically. The server listens on localhost
+only, with Cloudflare providing public HTTPS. After updating website source, run
+the prepare command again; restart `ev-synthetic-engine-web` if `web/serve.py` changes.
+
+### Android build
+
 Requirements: Android Studio (or the Android SDK with platform 35) and JDK 17+.
 
 ```bash

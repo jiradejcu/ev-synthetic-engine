@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101214">
+  <meta name="description" content="Download EV Synthetic Engine for Android Auto and listen to the V8, inline-four, and flat-six engine demos.">
+  <title>EV Synthetic Engine</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="header wrap">
+    <a class="brand" href="/" aria-label="EV Synthetic Engine home"><span class="brand-mark" aria-hidden="true">EV</span> SYNTHETIC ENGINE</a>
+    <a class="source" href="https://github.com/jiradejcu/ev-synthetic-engine">Source on GitHub</a>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">ANDROID + ANDROID AUTO</p>
+        <h1 id="title">Electric drive.<br><span>Combustion character.</span></h1>
+        <p class="intro">An engine soundtrack that responds to how your car moves. Hear the revs, feel the shifts, and watch the tachometer come alive.</p>
+        <a class="button" href="/downloads/ev-synthetic-engine-v1.0.apk" download>Download Android app <span>2.7 MB</span></a>
+        <p class="download-note">Version 1.0 · Debug APK · Android 8.0 or later</p>
+        <a class="text-link" href="#listen">Listen to the engine demos</a>
+      </div>
+      <div class="instrument" aria-label="Engine sound profiles: V8, inline-four, flat-six">
+        <div class="dial" aria-hidden="true"><div class="dial-inner"><span class="dial-label">SYNTHETIC ENGINE</span><strong>V8</strong><span class="dial-caption">CROSS-PLANE / 5.7</span><div class="dial-needle"></div><span class="dial-rpm">RPM × 1000</span></div></div>
+        <div class="profile-strip"><span>V8 <b>5.7</b></span><span>I4 <b>2.0</b></span><span>F6 <b>3.8</b></span></div>
+      </div>
+    </section>
+    <section id="listen" class="listen" aria-labelledby="listen-title">
+      <div class="section-heading"><div><p class="eyebrow">HEAR THE DIFFERENCE</p><h2 id="listen-title">Three engines. Three personalities.</h2></div><p>26-second demo drives rendered by the app’s engine.<br>Press play to listen; sound never starts automatically.</p></div>
+      <div class="sound-grid">
+        <article class="sound-card"><span class="engine-code">V8</span><h3>Cross-plane 5.7</h3><p>Deep exhaust pulses and the uneven rhythm of a cross-plane eight.</p><audio controls preload="none" aria-label="Play V8 cross-plane engine demo"><source src="/audio/drive-v8.wav" type="audio/wav">Your browser cannot play this audio.</audio><a href="/audio/drive-v8.wav" download>Download WAV</a></article>
+        <article class="sound-card"><span class="engine-code">I4</span><h3>Inline-four 2.0</h3><p>A compact four-cylinder voice that sharpens as the revs climb.</p><audio controls preload="none" aria-label="Play inline-four engine demo"><source src="/audio/drive-i4.wav" type="audio/wav">Your browser cannot play this audio.</audio><a href="/audio/drive-i4.wav" download>Download WAV</a></article>
+        <article class="sound-card"><span class="engine-code">F6</span><h3>Flat-six 3.8</h3><p>A smooth, high-revving flat-six with its own seven-speed gearbox.</p><audio controls preload="none" aria-label="Play flat-six engine demo"><source src="/audio/drive-f6.wav" type="audio/wav">Your browser cannot play this audio.</audio><a href="/audio/drive-f6.wav" download>Download WAV</a></article>
+      </div>
+      <p class="caption">These are recorded audio previews. Live simulation, the tachometer, and car sensors run in the Android app.</p>
+    </section>
+    <section class="setup" aria-labelledby="setup-title">
+      <div><p class="eyebrow">GET STARTED</p><h2 id="setup-title">Bring the engine<br>to your phone.</h2><p>Try Demo mode while parked, using the on-screen accelerator and brake.</p></div>
+      <ol>
+        <li><h3>Install the APK</h3><p>Download the app on your Android phone. Open the APK and allow installation from your browser if Android asks.</p></li>
+        <li><h3>Try it on your phone</h3><p>Open EV Synthetic Engine, choose an engine, and use Demo mode to hear the full pipeline without driving.</p></li>
+        <li><h3>Connect Android Auto</h3><p>Enable developer mode and Unknown sources in Android Auto, then connect to your car. Grant location access when prompted for GPS speed.</p></li>
+      </ol>
+    </section>
+    <aside class="build-info"><p><strong>About this build</strong> This is the project’s GitHub Actions debug build from <a href="https://github.com/jiradejcu/ev-synthetic-engine/commit/62c5ad7741b8e55ac863fb5e2d9d997c986d4ae3">main · 62c5ad7</a>. Android Auto support depends on your head unit. Keep the volume low enough to hear traffic.</p><a href="/downloads/SHA256SUMS.txt">APK checksum</a><a href="https://github.com/jiradejcu/ev-synthetic-engine/actions/runs/43517158929">Build details</a></aside>
+  </main>
+  <footer class="wrap"><span>EV SYNTHETIC ENGINE</span><span>Procedural sound. Responsive motion.</span></footer>
+</body>
+</html>

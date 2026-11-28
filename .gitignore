@@ -9,3 +9,5 @@ captures/
 .cxx/
 *.apk
 *.aab
+web/dist/
+__pycache__/
